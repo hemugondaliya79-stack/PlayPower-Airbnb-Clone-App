@@ -8,5 +8,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: '/PlayPower-Airbnb-Clone-App/',
 })
 
