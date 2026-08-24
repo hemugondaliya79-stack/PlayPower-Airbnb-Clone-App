@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF385C" />
+      <stop offset="100%" stop-color="#E00B41" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#F8FAFC" />
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1200" height="70" fill="url(#brandGrad)" />
+  <text x="40" y="44" fill="#FFFFFF" font-size="22" font-weight="700" letter-spacing="0.5">Airbnb-Clone: Production-Scale Marketplace Architecture</text>
+  <text x="960" y="44" fill="#FFFFFF" font-size="14" font-weight="500">Candidate: Gondaliya Hemankshi</text>
+
+  <!-- 1. Client Layer -->
+  <g transform="translate(40, 100)">
+    <rect width="200" height="660" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="200" height="42" rx="14" fill="#3B82F6" />
+    <text x="100" y="27" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">1. CLIENT LAYER</text>
+
+    <!-- Sub boxes -->
+    <rect x="15" y="60" width="170" height="75" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1" />
+    <text x="100" y="90" fill="#1E3A8A" font-size="13" font-weight="700" text-anchor="middle">Desktop Web App</text>
+    <text x="100" y="110" fill="#3B82F6" font-size="11" text-anchor="middle">React 19 + Vite (SPA)</text>
+
+    <rect x="15" y="150" width="170" height="75" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1" />
+    <text x="100" y="180" fill="#1E3A8A" font-size="13" font-weight="700" text-anchor="middle">SSR / Next.js Pages</text>
+    <text x="100" y="200" fill="#3B82F6" font-size="11" text-anchor="middle">SEO Indexing & Metadata</text>
+
+    <rect x="15" y="240" width="170" height="75" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1" />
+    <text x="100" y="270" fill="#1E3A8A" font-size="13" font-weight="700" text-anchor="middle">Mobile Apps</text>
+    <text x="100" y="290" fill="#3B82F6" font-size="11" text-anchor="middle">React Native / iOS & Android</text>
+
+    <rect x="15" y="330" width="170" height="90" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1" />
+    <text x="100" y="360" fill="#1E3A8A" font-size="13" font-weight="700" text-anchor="middle">Client State & Cache</text>
+    <text x="100" y="380" fill="#3B82F6" font-size="11" text-anchor="middle">TanStack Query</text>
+    <text x="100" y="400" fill="#64748B" font-size="10" text-anchor="middle">Optimistic UI & Prefetch</text>
+  </g>
+
+  <!-- 2. CDN & Edge Gateway -->
+  <g transform="translate(270, 100)">
+    <rect width="210" height="660" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="210" height="42" rx="14" fill="#8B5CF6" />
+    <text x="105" y="27" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">2. CDN & GATEWAY</text>
+
+    <rect x="15" y="60" width="180" height="110" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1" />
+    <text x="105" y="90" fill="#4C1D95" font-size="13" font-weight="700" text-anchor="middle">Global Anycast CDN</text>
+    <text x="105" y="112" fill="#7C3AED" font-size="11" text-anchor="middle">Cloudflare / Vercel Edge</text>
+    <text x="105" y="132" fill="#64748B" font-size="10" text-anchor="middle">DDoS / SSL Termination</text>
+    <text x="105" y="148" fill="#64748B" font-size="10" text-anchor="middle">Edge Caching (&lt;50ms TTFB)</text>
+
+    <rect x="15" y="185" width="180" height="120" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1" />
+    <text x="105" y="215" fill="#4C1D95" font-size="13" font-weight="700" text-anchor="middle">API Gateway</text>
+    <text x="105" y="237" fill="#7C3AED" font-size="11" text-anchor="middle">Kong / Envoy / AWS APIGW</text>
+    <text x="105" y="257" fill="#64748B" font-size="10" text-anchor="middle">JWT Auth & Rate Limiting</text>
+    <text x="105" y="275" fill="#64748B" font-size="10" text-anchor="middle">Circuit Breakers & Telemetry</text>
+
+    <rect x="15" y="320" width="180" height="90" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1" />
+    <text x="105" y="350" fill="#4C1D95" font-size="13" font-weight="700" text-anchor="middle">Media CDN & Resize</text>
+    <text x="105" y="372" fill="#7C3AED" font-size="11" text-anchor="middle">Imgix / Cloudflare Images</text>
+    <text x="105" y="390" fill="#64748B" font-size="10" text-anchor="middle">Auto WebP/AVIF Compression</text>
+  </g>
+
+  <!-- 3. Microservices Core -->
+  <g transform="translate(510, 100)">
+    <rect width="220" height="660" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="220" height="42" rx="14" fill="#0EA5E9" />
+    <text x="110" y="27" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">3. MICROSERVICES (K8s)</text>
+
+    <rect x="15" y="60" width="190" height="65" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+    <text x="110" y="88" fill="#0369A1" font-size="12" font-weight="700" text-anchor="middle">Listing & Inventory Svc</text>
+    <text x="110" y="108" fill="#64748B" font-size="10" text-anchor="middle">Details, Amenities, Room Specs</text>
+
+    <rect x="15" y="135" width="190" height="65" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+    <text x="110" y="163" fill="#0369A1" font-size="12" font-weight="700" text-anchor="middle">Booking & Reservation Engine</text>
+    <text x="110" y="183" fill="#64748B" font-size="10" text-anchor="middle">ACID Locking & Availability</text>
+
+    <rect x="15" y="210" width="190" height="65" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+    <text x="110" y="238" fill="#0369A1" font-size="12" font-weight="700" text-anchor="middle">Search & Geospatial Svc</text>
+    <text x="110" y="258" fill="#64748B" font-size="10" text-anchor="middle">Radius / Map Bounds / Filters</text>
+
+    <rect x="15" y="285" width="190" height="65" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+    <text x="110" y="313" fill="#0369A1" font-size="12" font-weight="700" text-anchor="middle">Reviews & Ratings Svc</text>
+    <text x="110" y="333" fill="#64748B" font-size="10" text-anchor="middle">Category Scores & Moderation</text>
+
+    <rect x="15" y="360" width="190" height="65" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1" />
+    <text x="110" y="388" fill="#0369A1" font-size="12" font-weight="700" text-anchor="middle">Payment & Payout Svc</text>
+    <text x="110" y="408" fill="#64748B" font-size="10" text-anchor="middle">Stripe / Escrow / Currency</text>
+  </g>
+
+  <!-- 4. Caching & Search Engine -->
+  <g transform="translate(760, 100)">
+    <rect width="200" height="660" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="200" height="42" rx="14" fill="#10B981" />
+    <text x="100" y="27" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">4. CACHE &amp; SEARCH</text>
+
+    <rect x="15" y="60" width="170" height="90" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+    <text x="100" y="90" fill="#065F46" font-size="13" font-weight="700" text-anchor="middle">Redis Cluster</text>
+    <text x="100" y="112" fill="#059669" font-size="11" text-anchor="middle">In-Memory Cache</text>
+    <text x="100" y="130" fill="#64748B" font-size="10" text-anchor="middle">Redlock (No Double-Book)</text>
+
+    <rect x="15" y="165" width="170" height="100" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+    <text x="100" y="195" fill="#065F46" font-size="13" font-weight="700" text-anchor="middle">Elasticsearch / OpenSearch</text>
+    <text x="100" y="217" fill="#059669" font-size="11" text-anchor="middle">Geo-Spatial Inverted Index</text>
+    <text x="100" y="235" fill="#64748B" font-size="10" text-anchor="middle">Faceted Filters &amp; Ranking</text>
+
+    <rect x="15" y="280" width="170" height="90" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+    <text x="100" y="310" fill="#065F46" font-size="13" font-weight="700" text-anchor="middle">Apache Kafka Bus</text>
+    <text x="100" y="332" fill="#059669" font-size="11" text-anchor="middle">Event-Driven Topics</text>
+    <text x="100" y="350" fill="#64748B" font-size="10" text-anchor="middle">Async Emails &amp; Webhooks</text>
+  </g>
+
+  <!-- 5. Databases & Storage -->
+  <g transform="translate(985, 100)">
+    <rect width="180" height="660" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)" />
+    <rect width="180" height="42" rx="14" fill="#F59E0B" />
+    <text x="90" y="27" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">5. STORAGE &amp; DB</text>
+
+    <rect x="15" y="60" width="150" height="95" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1" />
+    <text x="90" y="88" fill="#92400E" font-size="12" font-weight="700" text-anchor="middle">PostgreSQL Cluster</text>
+    <text x="90" y="108" fill="#D97706" font-size="10" text-anchor="middle">Primary (ACID Bookings)</text>
+    <text x="90" y="125" fill="#64748B" font-size="9" text-anchor="middle">Multi-AZ Read Replicas</text>
+
+    <rect x="15" y="170" width="150" height="80" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1" />
+    <text x="90" y="198" fill="#92400E" font-size="12" font-weight="700" text-anchor="middle">MongoDB Store</text>
+    <text x="90" y="218" fill="#D97706" font-size="10" text-anchor="middle">Unstructured Reviews</text>
+    <text x="90" y="233" fill="#64748B" font-size="9" text-anchor="middle">User Activity Logs</text>
+
+    <rect x="15" y="265" width="150" height="85" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1" />
+    <text x="90" y="293" fill="#92400E" font-size="12" font-weight="700" text-anchor="middle">AWS S3 / R2</text>
+    <text x="90" y="313" fill="#D97706" font-size="10" text-anchor="middle">Raw Image Storage</text>
+    <text x="90" y="328" fill="#64748B" font-size="9" text-anchor="middle">Immutable Backups</text>
+  </g>
+</svg>
